@@ -21,10 +21,10 @@
   nav a { color: #cfe0ef; text-decoration: none; margin-left: 28px; font-size: 15px; }
   nav a:hover { color: #fff; }
 
-  .hero { background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 60%, #15508a 100%); color: #fff; padding: 90px 0 100px; }
-  .hero h1 { font-size: 38px; font-weight: 700; margin-bottom: 18px; }
-  .hero p { font-size: 17px; color: #c9dcec; max-width: 640px; }
-  .hero .en { margin-top: 14px; font-size: 13px; color: #7f9dbb; letter-spacing: 1px; }
+  .hero { background: linear-gradient(rgba(8,28,51,.72), rgba(8,28,51,.72)), url("img/banner-yantian-port.webp") center/cover no-repeat; color: #fff; padding: 110px 0 130px; }
+  .hero h1 { font-size: 38px; font-weight: 700; margin-bottom: 18px; text-shadow: 0 2px 8px rgba(0,0,0,.4); }
+  .hero p { font-size: 17px; color: #dceaf5; max-width: 640px; text-shadow: 0 1px 4px rgba(0,0,0,.4); }
+  .hero .en { margin-top: 14px; font-size: 13px; color: #9dbbd6; letter-spacing: 1px; }
 
   section { padding: 70px 0; }
   section.alt { background: var(--bg-soft); }
@@ -42,6 +42,11 @@
   .stat { text-align: center; }
   .stat b { display: block; font-size: 30px; color: var(--accent); }
   .stat span { font-size: 13px; color: var(--muted); }
+
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 40px; }
+  .gallery figure { margin: 0; }
+  .gallery img { width: 100%; height: 220px; object-fit: cover; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  .gallery figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-top: 8px; }
 
   footer { background: var(--navy-deep); color: #9db8d0; padding: 44px 0 30px; font-size: 14px; }
   footer h4 { color: #fff; font-size: 16px; margin-bottom: 12px; }
@@ -85,6 +90,13 @@
       <div class="stat"><b>2013</b><span>公司成立</span></div>
       <div class="stat"><b>10+ 年</b><span>危险品物流深耕</span></div>
       <div class="stat"><b>4 大口岸</b><span>盐田·蛇口·大铲湾·南沙</span></div>
+    </div>
+    <div class="gallery">
+      <figure><img src="img/dg-crates-un3480.webp" loading="lazy" alt="锂电池危险货物木箱包装（UN3480）"><figcaption>锂电池货物 UN3480 合规木箱包装</figcaption></figure>
+      <figure><img src="img/dg-mark-closeup.webp" loading="lazy" alt="UN 包装认证标记特写"><figcaption>UN 认证包装标记</figcaption></figure>
+      <figure><img src="img/loading-pallet.webp" loading="lazy" alt="危险货物托盘装柜实况"><figcaption>装柜实况：危货托盘打膜加固</figcaption></figure>
+      <figure><img src="img/loading-forklift.webp" loading="lazy" alt="叉车装柜作业"><figcaption>叉车装柜作业</figcaption></figure>
+      <figure><img src="img/loading-container.webp" loading="lazy" alt="整柜到厂装货"><figcaption>整柜到厂装货</figcaption></figure>
     </div>
   </div>
 </section>
